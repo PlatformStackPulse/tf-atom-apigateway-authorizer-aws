@@ -78,7 +78,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "authorizer" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
@@ -99,7 +99,7 @@ module "authorizer" {
 
 ```hcl
 module "authorizer" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
